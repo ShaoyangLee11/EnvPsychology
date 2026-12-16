@@ -47,7 +47,7 @@ Windows 建议 Microsoft YaHei，Linux 建议 Noto Sans CJK SC。Matplotlib 自�
 
 ## 输出索引(../Milan_POE)
 
-| `../Milan_POE/outputs/tables` 文件名（省略 .csv） | 内容 |
+| `./Milan_POE/outputs/tables` 文件名（省略 .csv） | 内容 |
 |---|---|
 | audit、runs、frequency_check、sample | 质量、最长连答分布、频数与实际分母、样本描述 |
 | weights、cluster_check | 团队提供的全局权重、原聚类明细 |
