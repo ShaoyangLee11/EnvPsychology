@@ -1,6 +1,6 @@
-# 米兰楼室内公共自习空间 POE
+# XJTU-米兰楼室内公共自习空间 POE
 
-[图文研究报告](outputs/reports/analysis_report.html) [Markdown 报告](outputs/reports/analysis_report.md) · [指标主表](outputs/tables/items.csv) · [评审模板](outputs/tables/review_template.csv)
+[图文研究报告](../Milan_POE/outputs/reports/analysis_report.html) [Markdown 报告](../Milan_POE/outputs/reports/analysis_report.md) · [指标主表](../Milan_POE/outputs/tables/items.csv) · [评审模板](../Milan_POE/outputs/tables/review_template.csv)
 
 
 ## 复现
