@@ -1,0 +1,157 @@
+{
+  "start": "2026-12-16T23:16:06.126700+08:00",
+  "python": "3.13.9",
+  "config": {
+    "seed": 20261216,
+    "bootstrap": 3000,
+    "short_seconds": 45,
+    "dpi": 320,
+    "files": {
+      "raw": "按序号_米兰楼公共自习空间使用后评价.xlsx",
+      "freq": "QueryStats.xlsx",
+      "ahp": "米兰楼_AHP权重 修正版.xlsx",
+      "cluster": "米兰楼_聚类明细.csv",
+      "slides": "02-使用后评价(2)(1).pdf"
+    }
+  },
+  "notes": [],
+  "sha256": {
+    "raw": "4a02abfa51c511dc1f14e84ee8684a88b276cbce2a31315d7eb0fb348a2139bd",
+    "freq": "316bd34e4c45389b4d5ce9531b6acc5bd8d25dc5865a46597f4ddc242af0b56b",
+    "ahp": "c56ce9b553e7f6eecb532726152526bcd625e8d0298c3f947be58f454780f308",
+    "cluster": "d901a3e91cb55c1b1f940bcc5a716f7f7cfb83d8c3f3889ab4049e002fc60675",
+    "slides": "79b9966efd945f5fca5dda53b2be7c7b4216bc8067b1dc1d48ee9a68b9c3a618"
+  },
+  "weight_sum": 0.9999999999999996,
+  "weight_source": "团队已确认的 SPSS 全局权重，所有样本情景固定使用",
+  "shape": [
+    58,
+    38
+  ],
+  "mismatches": 0,
+  "font": "Microsoft YaHei",
+  "end": "2026-12-16T23:16:31.763458+08:00",
+  "tables": [
+    "weights",
+    "cluster_check",
+    "audit",
+    "runs",
+    "frequency_check",
+    "sample",
+    "ratings",
+    "reliability",
+    "citc",
+    "factorability",
+    "pearson",
+    "association",
+    "review",
+    "review_template",
+    "items",
+    "ipa",
+    "criterion",
+    "dimensions",
+    "clusters",
+    "gap3",
+    "gap4",
+    "sensitivity",
+    "stability",
+    "scores"
+  ],
+  "figures": [
+    {
+      "file": "01_sample_Q1",
+      "title": "受访者身份",
+      "source": "sample"
+    },
+    {
+      "file": "02_sample_Q2",
+      "title": "专业分布",
+      "source": "sample"
+    },
+    {
+      "file": "03_sample_Q3",
+      "title": "使用频率",
+      "source": "sample"
+    },
+    {
+      "file": "04_sample_Q4",
+      "title": "使用时段",
+      "source": "sample"
+    },
+    {
+      "file": "05_sample_Q5",
+      "title": "使用目的",
+      "source": "sample"
+    },
+    {
+      "file": "06_likert",
+      "title": "五级评价分布",
+      "source": "items"
+    },
+    {
+      "file": "07_forest",
+      "title": "各项绩效与估计区间",
+      "source": "items"
+    },
+    {
+      "file": "08_dimensions",
+      "title": "五个维度的加权绩效",
+      "source": "dimensions"
+    },
+    {
+      "file": "09_weights",
+      "title": "全局权重的三组分布",
+      "source": "cluster_check + clusters"
+    },
+    {
+      "file": "10_weight",
+      "title": "专家权重 IPA   /   中性基准",
+      "source": "ipa + items"
+    },
+    {
+      "file": "11_weight",
+      "title": "专家权重 IPA   /   相对基准",
+      "source": "ipa + items"
+    },
+    {
+      "file": "12_tier",
+      "title": "聚类六区域 IPA   /   相对基准",
+      "source": "ipa + items"
+    },
+    {
+      "file": "13_rho",
+      "title": "关联 IPA   /   中性基准",
+      "source": "ipa + items"
+    },
+    {
+      "file": "14_rho",
+      "title": "关联 IPA   /   相对基准",
+      "source": "ipa + items"
+    },
+    {
+      "file": "15_priority",
+      "title": "距 4 分目标的加权缺口",
+      "source": "gap4"
+    },
+    {
+      "file": "16_pearson",
+      "title": "指标间的线性相关",
+      "source": "pearson"
+    },
+    {
+      "file": "17_alpha",
+      "title": "内部一致性与重抽样区间",
+      "source": "reliability"
+    },
+    {
+      "file": "18_citc",
+      "title": "校正题总相关",
+      "source": "citc"
+    },
+    {
+      "file": "19_screening",
+      "title": "样本筛选前后的题项均值",
+      "source": "sensitivity"
+    }
+  ]
+}

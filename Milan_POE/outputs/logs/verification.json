@@ -1,0 +1,17 @@
+{
+  "same_result_csv": 24,
+  "figure_files": 57,
+  "html_links": "passed",
+  "scope": "固定采用团队权重和原聚类，仅对问卷样本和目标分值进行敏感性分析",
+  "figure_style": {
+    "background": "#FFFFFF",
+    "top_right_header": false,
+    "pdf_render_checked": 19,
+    "png_svg_tested": 19,
+    "time": "2026-12-16T23:31:49.224048+08:00",
+    "top_left_number": false,
+    "bottom_left_caption": false,
+    "ipa_alpha": 0.08,
+    "tier_alpha": 0.09
+  }
+}

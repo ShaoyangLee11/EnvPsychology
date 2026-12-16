@@ -1,0 +1,10 @@
+seed: 20261216
+bootstrap: 3000
+short_seconds: 45
+dpi: 320
+files:
+  raw: 按序号_米兰楼公共自习空间使用后评价.xlsx
+  freq: QueryStats.xlsx
+  ahp: 米兰楼_AHP权重 修正版.xlsx
+  cluster: 米兰楼_聚类明细.csv
+  slides: 02-使用后评价(2)(1).pdf
